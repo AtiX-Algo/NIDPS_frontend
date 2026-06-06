@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+body {
+  background-color: #070303; 
+  color: #e5e5e5;
+  /* Tech-noir subtle red grid background */
+  background-image: 
+    linear-gradient(rgba(220, 38, 38, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(220, 38, 38, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+@utility glass-panel {
+  background: rgba(15, 5, 5, 0.85);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(50, 15, 15, 0.5);
+  border-radius: 0.5rem;
+}
+
+@utility card-glow {
+  box-shadow: 0 0 25px rgba(220, 38, 38, 0.15);
+  border: 1px solid rgba(220, 38, 38, 0.4);
+}
